@@ -1,4 +1,4 @@
-This is a component of the [[Ship Interface]]. It controls the [[Ship]]'s [[CommandCenter]].
+This is a component of the [[Ship Interface]]. It controls the [[Ship]]'s [[Command Center]].
 
 ###Instance Methods
 
@@ -22,7 +22,7 @@ This is a component of the [[Ship Interface]]. It controls the [[Ship]]'s [[Comm
     This [[Command]] can only be invoked if you can reach x from your current
     location. If not, you will simply not move.
 
-    RETURNS a [[Travel Command]] to [[Travel]] to a [[SpaceNode]] with x as id
+    RETURNS a [[Travel Command]] to [[Travel]] to a [[Space Node]] with x as id
 			
 ####collect_command( x )
     This [[Command]] can only be invoked if there is [[Deuterium]] at your
@@ -37,14 +37,14 @@ This is a component of the [[Ship Interface]]. It controls the [[Ship]]'s [[Comm
     RETURNS a [[Transfer Command]] to [[Transfer]] x [[Energy]] to [[Ship]] y
 		
 ####scan_command
-    RETURNS a [[ScanCommand]] to [[Scan]] the current [[SpaceNode]]
+    RETURNS a [[Scan Command]] to [[Scan]] the current [[Space Node]]
 
 ####build_command( x )
     This [[Command]] can only be invoked if you are at a [[Planet]] and it holds
     a [[Factory]]. Additionally, x has to be [[Research]]ed. If not, you will
     simply not build it.
 
-    RETURNS a [[BuildCommand]] to [[Build]] a [[Buildable]] with id x
+    RETURNS a [[Build Command]] to [[Build]] a [[Buildable]] with id x
 		
 ####research_command( x )
     This [[Command]] can only be invoked if you are at a [[Planet]] and it holds
@@ -53,17 +53,17 @@ This is a component of the [[Ship Interface]]. It controls the [[Ship]]'s [[Comm
     Additionally, you can [[Encode Research in Communication]]. If not, you will
     simply not research it.
 
-    RETURNS a [[ResearchCommand]] to [[Research]] a [[Buildable]] with id x
+    RETURNS a [[Research Command]] to [[Research]] a [[Buildable]] with id x
 	
 ####communicate_command( *data )
     Provide unlimited amount of data to [[Communicate]] to all ships in range.
     You can [[Encode Research in Communication]]. Remember that each byte costs
     energy and everyone receives your communication.
 
-    RETURNS a [[CommunicateCommand]] to [[Communicate]] all data to [[Ship]]s in range
+    RETURNS a [[Communicate Command]] to [[Communicate]] all data to [[Ship]]s in range
 		
 ###attack_command( x )
     This [[Command]] can only be invoked if there is a [[Ship]] x at your 
     current location.
 
-    RETURNS an [[AttackCommand]] to [[Attack]] the [[Ship]] x
+    RETURNS an [[Attack Command]] to [[Attack]] the [[Ship]] x
