@@ -33,4 +33,4 @@ This is the ship interface you can access through your [[Crew]]. Use this interf
     RETURNS The last [[Command Report]]
 	
 ####command_center
-    RETURNS  The [[CommandCenter Interface]] of this ship
+    RETURNS  The [[Command Center Interface]] of this ship
