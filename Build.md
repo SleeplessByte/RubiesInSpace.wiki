@@ -9,4 +9,4 @@ Building is building a [[Buildable]] using the [[Factory]] at the [[Planet]] on 
 
 ###Result
 - When the item is a [[Ship]], this results into [[Ship Creation]]
-- When the item is an [[Technology]], this results into [[Applying Upgrade]]
+- When the item is a [[Technology]], this results into [[Applying Upgrade]]
