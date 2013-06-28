@@ -11,4 +11,5 @@ The components for the ship can also only be accessed through their interface.
 
 ###[[Scan]] Result
 - `:owner` The owner identifier of the ship
+- `:identifier` The ship identifer of the ship. Use this to [[Transfer]] or [[Attack]]
 - later this will have more based on tech
