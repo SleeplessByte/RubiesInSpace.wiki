@@ -1,0 +1,1 @@
+Each [[Step]] the [[Command]] of each [[Ship]] is processed. This is a dynamic process that iterates through the different stages of the command chain. 
