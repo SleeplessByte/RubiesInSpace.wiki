@@ -1,4 +1,4 @@
-The Scan Result is created when the [[Scan]] has completed. The [[Command Center Interface]] of the [[Ship]] receives it and the [[Crew]] can read it out when the [[Crew#step-t-]] function is called.
+The Scan Report is created when the [[Scan]] has completed. The [[Command Center Interface]] of the [[Ship]] receives it and the [[Crew]] can read it out when the [[Crew#step-t-]] function is called.
 
 ###Flow
 [[Scan Command]] to [[Scan]] to Scan Report
