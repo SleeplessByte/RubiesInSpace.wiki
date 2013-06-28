@@ -1,4 +1,4 @@
-Building is building a [[Buildable]] using the [[Factory]] at the [[Planet]] on the current location.
+Build is building a [[Buildable]] using the [[Factory]] at the [[Planet]] on the current location.
 
 ###Costs
 - The [[Energy]] costs for the [[Buildable]]
