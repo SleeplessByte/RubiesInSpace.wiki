@@ -7,5 +7,5 @@ Travelling is moving from one [[Space Node]] to another. It uses the [[Engine]] 
 - An amount of [[Deuterium]] is used by the [[Reactor]]
 
 ###Result
-- Moved the [[Ship]] to the destination [[SpaceNode]]
+- Moved the [[Ship]] to the destination [[Space Node]]
 - Depleted [[Energy]] by the used amount of [[Deuterium]] 
