@@ -1,0 +1,1 @@
+An Active Player is a [[Player]] who still has at least one [[Ship]] that is not dead. A ship is dead when its lost all its [[Energy]].
