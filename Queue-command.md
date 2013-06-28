@@ -6,11 +6,11 @@ Each step your [[Crew]] is allowed to Queue [[Command]]s through the [Command Ce
     queued.
 
 The [[Command]]s that you can queue are
-- [Attack](Attack+Command)
-- [Build](Build Command)
-- [Collect](Collect Command)
-- [Communicate](Communicate Command)
-- [Research](Research Command)
-- [Scan](Scan Command)
-- [Transfer](Transfer Command)
+- [Attack](Attack-Command)
+- [Build](Build-Command)
+- [Collect](Collect-Command)
+- [Communicate](Communicate-Command)
+- [Research](Research-Command)
+- [Scan](Scan-Command)
+- [Transfer](Transfer-Command)
 - [Travel](Travel Command)
