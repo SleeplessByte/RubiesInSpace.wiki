@@ -61,5 +61,5 @@ The interface has some components:
 ####collector
     RETURNS  The [[Collector Interface]] of this ship
 
-####weapons
+####weapons_rack
     RETURNS  The [[Weapons Rack Interface]] of this ship
