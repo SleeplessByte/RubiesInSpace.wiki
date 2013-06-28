@@ -18,7 +18,7 @@ This list of methods is required for each crew. Failing to implement on of these
 ####step( t )
     This function is called each time the [[Ship]] is not busy. t is the [[Step]]
     value at the time of the invocation. This is where you do your brain and 
-    invoke the [[CommandCenter Interface]] to [[Queue Command]]s
+    invoke the [[Command Center Interface]] to [[Queue Command]]s
 
 ####event( data )
     When an [[Event]] occurs, this function is called.
