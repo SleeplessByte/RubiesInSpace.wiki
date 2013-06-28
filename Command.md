@@ -1,4 +1,4 @@
-A Command is an action that the [[Crew]] created using the [[Command Center Interface]]. It can be [queued](Queue command). When a command is executed it will result in a [[Command Report]]
+A Command is an action that the [[Crew]] created using the [[Command Center Interface]]. It can be [queued](Queue command). When a command is executed it will result in a [[Command Report]].
 
 ###Commands
 - [[Attack Command]]
