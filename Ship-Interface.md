@@ -21,7 +21,7 @@ This is the ship interface you can access through your [[Crew]]. Use this interf
     RETURNS The [[Energy]] level in points
 
 ####energy_capacity
-    See [[Ship Upgrades]] on how to raise this number
+    See [[Ship Upgrades]] and [[Upgrade Creation]] on how to raise this number
     RETURNS The maximimum [[Energy]] level in points
 
 ####energy_ratio
