@@ -62,7 +62,7 @@ This is a component of the [[Ship Interface]]. It controls the [[Ship]]'s [[Comm
 
     RETURNS a [[Communicate Command]] to [[Communicate]] all data to [[Ship]]s in range
 		
-###attack_command( x )
+####attack_command( x )
     This [[Command]] can only be invoked if there is a [[Ship]] x at your 
     current location.
 
