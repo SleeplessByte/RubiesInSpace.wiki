@@ -1,0 +1,1 @@
+You can Collect energy by using the [[Collect Command]].
