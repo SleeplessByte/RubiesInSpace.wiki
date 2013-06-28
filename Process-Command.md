@@ -1,1 +1,3 @@
-Each [[Step]] the [[Command]] of each [[Ship]] is processed. This is a dynamic process that iterates through the different stages of the command chain. 
+Each [[Step]] the [[Command]] of each [[Ship]] is processed. This is a dynamic process that iterates through the different stages of the command chain. After all [[Ship]]s are processed, the [[Ship]]s that died will be removed. This mimics the behaviour of simultaneous actions, although there are some quirks. 
+
+These quirks are minimal, so don't worry about it. If a [[Player]] is going to kill you, he will.
