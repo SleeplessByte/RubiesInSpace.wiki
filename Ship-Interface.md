@@ -1,4 +1,4 @@
-This is the ship interface you can access through your [[Crew]]. Use this interface to read from and write to your ship. 
+This is the ship interface you can access through your [[Crew]]. Use this interface to read from and write to your [[Ship]]. 
 
 ### Components
 The interface has some components:
@@ -7,7 +7,7 @@ The interface has some components:
 - `reactor` The [[Reactor Interface]] of this ship
 - `scanner` The [[Scanner Interface]] of this ship
 - `collector` The [[Collector Interface]] of this ship
-- `weapons` The [[Weapons Rack Interface]] of this ship
+- `weapons_rack` The [[Weapons Rack Interface]] of this ship
 
 ### Instance Methods
 
