@@ -2,7 +2,7 @@
 
 - Set the `birthdate` to `Time.now`
 - Set the `seed`
-- Use the [[BasicSpaceGenerator]]
+- Use the [[Basic Space Generator]]
 
 ###The Seed
 
