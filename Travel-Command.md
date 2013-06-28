@@ -1,7 +1,7 @@
 The Travel Command is created by the [[Command Center Interface]] of the [[Ship]] and is used to [[Travel]] to a [[Space Node]].
 
 ###Flow
-Travel Command to [[Travel ]] to [[Travel Report]]
+Travel Command to [[Travel]] to [[Travel Report]]
 
 ###Properties
 
