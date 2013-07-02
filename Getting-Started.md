@@ -22,5 +22,5 @@ And off course
 - [[Space Path]]
 
 Finally also
-- [[Events]]
+- [[Event]]
 - [[Battle]]
