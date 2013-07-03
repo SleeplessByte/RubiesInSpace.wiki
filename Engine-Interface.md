@@ -3,7 +3,7 @@ This is a component of the [[Ship Interface]]. It controls the [[Ship]]'s [[Engi
 ###Instance Methods
 
 ####power
-    RETURNS the power of the collector
+    RETURNS the power of the engine
 		
 ####warmup
     When the [[Crew]] schedules a [[Travel Command]], the actual travelling won't start
