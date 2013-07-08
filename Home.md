@@ -1,6 +1,6 @@
 Welcome to the _Rubies In Space_ wiki!
 
-You probably want to read the [[Getting Started]] guide.
+You probably want to read the [[Installation]] and [[Getting Started]] guides.
 
 ###Important
 - [[Crew]]: This is you!
