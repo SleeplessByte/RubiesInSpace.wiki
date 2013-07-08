@@ -10,3 +10,8 @@ Runing the simulation
 7. Now add players using [/players/join](http://localhost:4567/players/join)
 8. Generate a universe on [/simulation](http://localhost:4567/simulation)
 9. Start the simulation
+
+Adding Crews
+---------------------
+1. See [/crews](http://localhost:4567/crews) for instructions
+2. Read the [[Getting Started]] guide
