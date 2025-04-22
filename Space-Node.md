@@ -6,7 +6,7 @@ A space node is always a:
 - [[Asteroid]]
 
 
-###[[Scan]] Result
+### [[Scan]] Result
 - For a [[Star]] see [[Star#scan-result]]
 - For a [[Planet]] see [[Planet#scan-result]]
 - For am [[Asteroid]] see [[Asteroid#scan-result]]
