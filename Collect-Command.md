@@ -1,12 +1,12 @@
 The Collect Command is created by the [[Command Center Interface]] of the [[Ship]] and is used to [[Collect]] [[Deuterium]] from a [[Space Node]].
 
-###Flow
+### Flow
 Collect Command to [[Collect]] to [[Collect Report]]
 
-###Properties
+### Properties
 
-####source
+#### source
     RETURNS the source interface of the [[Command]]
 
-####duration
+#### duration
     RETURNS the duration in [[Step]]s for this collect
