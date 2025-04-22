@@ -1,7 +1,7 @@
 Scanning is retrieving information about the current location. It uses the [[Scanner]] component of the [[Ship]].
 
-###Flow
+### Flow
 [[Scan Command]] to Scan to [[Scan Report]]
 
-###Costs
+### Costs
 - Nothing
