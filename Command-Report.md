@@ -1,6 +1,6 @@
 A command report is the result of a [[Command]].
 
-###Reports
+### Reports
 - [[Attack Report]]
 - [[Build Report]]
 - [[Collect Report]]
