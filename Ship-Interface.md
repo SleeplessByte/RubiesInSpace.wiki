@@ -11,55 +11,69 @@ The interface has some components:
 
 ### Instance Methods
 
-####identifier
-    RETURNS The unique identifier for this ship
-
-####name
-    See [[Ship Creation]] on how to provide the name
+#### identifier
     
-    RETURNS The (given) name of the ship
+RETURNS The unique identifier for this ship
 
-####position
-    RETURNS The unique identifier of the current location
+#### name
+    
+See [[Ship Creation]] on how to provide the name
+    
+RETURNS The (given) name of the ship
 
-####data
-    See [[Ship Creation]] on how to provide the data
+#### position
+    
+RETURNS The unique identifier of the current location
+
+#### data
+    
+See [[Ship Creation]] on how to provide the data
    
-    RETURNS The (given) data hash of the [[Ship]]
+RETURNS The (given) data hash of the [[Ship]]
 
-####energy
-    See [[Collect Command]] on how to raise this number
+#### energy
     
-    RETURNS The [[Energy]] level in points
-
-####energy_capacity
-    See [[Ship Upgrades]] and [[Upgrade Creation]] on how to raise this number
+See [[Collect Command]] on how to raise this number
     
-    RETURNS The maximimum [[Energy]] level in points
+RETURNS The [[Energy]] level in points
 
-####energy_ratio
-    See [[Collect Command]] on how to raise this number
-    See [[Ship Upgrades]] and [[Upgrade Creation]] on how to raise this number
+#### energy_capacity
     
-    RETURNS The [[Energy]]level as a ratio
+See [[Ship Upgrades]] and [[Upgrade Creation]] on how to raise this number
+    
+RETURNS The maximimum [[Energy]] level in points
 
-####report
-    RETURNS The last [[Command Report]]
+#### energy_ratio
+    
+See [[Collect Command]] on how to raise this number
+See [[Ship Upgrades]] and [[Upgrade Creation]] on how to raise this number
+    
+RETURNS The [[Energy]]level as a ratio
+
+#### report
+    
+RETURNS The last [[Command Report]]
 	
-####command_center
-    RETURNS  The [[Command Center Interface]] of this ship
+#### command_center
+    
+RETURNS  The [[Command Center Interface]] of this ship
 
-####engine
-    RETURNS  The [[Engine Interface]] of this ship
+#### engine
+    
+RETURNS  The [[Engine Interface]] of this ship
 
-####reactor
-    RETURNS  The [[Reactor Interface]] of this ship
+#### reactor
+    
+RETURNS  The [[Reactor Interface]] of this ship
 
-####scanner
-    RETURNS  The [[Scanner Interface]] of this ship
+#### scanner
+    
+RETURNS  The [[Scanner Interface]] of this ship
 
-####collector
-    RETURNS  The [[Collector Interface]] of this ship
+#### collector
+    
+RETURNS  The [[Collector Interface]] of this ship
 
-####weapons_rack
-    RETURNS  The [[Weapons Rack Interface]] of this ship
+#### weapons_rack
+    
+RETURNS  The [[Weapons Rack Interface]] of this ship
