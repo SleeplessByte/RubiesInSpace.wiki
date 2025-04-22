@@ -4,8 +4,8 @@ You can get the Stardate by calling `Space.stardate( t )` and it will give you t
 
 The Stardate is formed by
 
-1. Take the [Universe](Space Generation)'s `:stardate`.`:century` * 10
-2. Add the [Universe](Space Generation)'s `:stardate`.`:season`
+1. Take the [[Universe|Space Generation]]'s `:stardate`.`:century` * 10
+2. Add the [[Universe|Space Generation]]'s `:stardate`.`:season`
 3. Subtract 200
 4. Multiply all by 1000
 5. Add `t` / 10
