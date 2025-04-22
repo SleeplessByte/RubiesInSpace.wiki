@@ -1,6 +1,7 @@
 You can get the Stardate by calling `Space.stardate( t )` and it will give you the star date for that [[Step]]. 
 
-###The Algorithm
+### The Algorithm
+
 The Stardate is formed by
 
 1. Take the [Universe](Space Generation)'s `:stardate`.`:century` * 10
@@ -9,10 +10,10 @@ The Stardate is formed by
 4. Multiply all by 1000
 5. Add `t` / 10
 
-###Pronunciation
+### Pronunciation
 `41014.2` is `four-one-o-one-four-point-2`
 
-###Reasoning
+### Reasoning
 I want the Stardate to be a five-digit-dot-one-digit-number as in the newer StarTrek series. 
 In these the stardate `ABCCC.D` would indicate 
 
@@ -21,7 +22,7 @@ In these the stardate `ABCCC.D` would indicate
 - `CCC` point in timeline (between 000 and 999, to indicate time of events)
 - `D` day in the episode
 
-###Example
+### Example
 Let `t = 142`
 
 1. `24 * 10` = `240`
@@ -30,7 +31,7 @@ Let `t = 142`
 4. `41 * 1000` = `41000`
 5. `41000 + 14.2` = `41014.2`
 
-###Universe Values
+### Universe Values
 At the time of writing
 
 - `:stardate`.`:century` => `24`
