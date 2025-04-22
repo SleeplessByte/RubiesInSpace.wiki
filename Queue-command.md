@@ -3,10 +3,10 @@ Each step your [[Crew]] is allowed to Queue [[Command]]s through the [Command Ce
 Queue the command by invoking the [[Command Center Interface#queue-command-]] function.
 
 ### When?
-    After each [[Command]], your ship will not be busy. This means that even though you 
-    can queue multiple commands at once, you will get control after each command. Use 
-    the [[Command-Center-Interface#next_command]] method to check if there is something 
-    queued.
+    
+After each [[Command]], your ship will not be busy. 
+This means that even though you can queue multiple commands at once, you will get control after each command. 
+Use the [[Command-Center-Interface#next_command]] method to check if there is something queued.
 
 ### Commands
 The [[Command]]s that you can queue are
